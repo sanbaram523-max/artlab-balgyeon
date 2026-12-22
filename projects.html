@@ -47,6 +47,8 @@
   .case:hover, .case:focus-visible { background: #EFF2FA; outline: none; }
   .case.hidden { display: none; }
   .case .ph { height: 130px; border-bottom: 1px solid var(--line-soft); background: repeating-linear-gradient(45deg, #F4F4F4, #F4F4F4 14px, #ECECEC 14px, #ECECEC 28px); display: flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; color: var(--ink-soft); text-transform: uppercase; }
+  .case .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .case .ph.has-img { background: none; padding: 0; }
   .case .bd { padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
   .case h3 { margin: 0; font-size: 1.1rem; font-weight: 900; line-height: 1.4; }
   .case .org { font-size: 0.83rem; color: var(--ink-soft); font-weight: 500; }
@@ -138,8 +140,8 @@
         <span class="more-cue">자세히 보기 →</span>
       </div>
     </div>
-    <div class="case" data-cat="train">
-      <div class="ph">Photo</div>
+    <div class="case" data-cat="train" data-photos="img/works/nature-curator-1.jpg,img/works/nature-curator-2.jpg">
+      <div class="ph has-img"><img src="img/works/nature-curator-1.jpg" alt="자연놀이 큐레이터 양성과정 참여자 단체 사진" loading="lazy" style="object-position:center 35%"></div>
       <div class="bd">
         <span class="eyebrow">사람 기르기</span>
         <h3>자연놀이 큐레이터 양성과정</h3>
@@ -218,8 +220,8 @@
         <span class="more-cue">자세히 보기 →</span>
       </div>
     </div>
-    <div class="case" data-cat="exhibit">
-      <div class="ph">Photo</div>
+    <div class="case" data-cat="exhibit" data-photos="img/works/hanji-1.jpg,img/works/hanji-2.jpg,img/works/hanji-3.jpg,img/works/hanji-4.jpg">
+      <div class="ph has-img"><img src="img/works/hanji-1.jpg" alt="[한:지] 전시의 지승공예 꽃신" loading="lazy" style="object-position:center"></div>
       <div class="bd">
         <span class="eyebrow">전시·예술</span>
         <h3>[한:지] 홍연화 &amp; 경록지승보존연구회</h3>
@@ -268,8 +270,8 @@
         <span class="more-cue">자세히 보기 →</span>
       </div>
     </div>
-    <div class="case" data-cat="pub edu">
-      <div class="ph">Photo</div>
+    <div class="case" data-cat="pub edu" data-photos="img/works/boardgame-1.jpg">
+      <div class="ph has-img"><img src="img/works/boardgame-1.jpg" alt="경기도 문화유산 탐험대 보드게임 보드판" loading="lazy" style="object-position:center"></div>
       <div class="bd">
         <span class="eyebrow">발행·교구</span>
         <h3>지역 역사 보드게임 교구 개발</h3>

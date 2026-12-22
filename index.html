@@ -74,9 +74,9 @@
   .hero-inner { padding: 72px 0 64px; }
   .hero h1 { margin: 0 0 8px; font-size: clamp(3rem, 10vw, 7.2rem); text-transform: uppercase; }
   .hero h1 .accent { color: var(--accent); }
-  .hero-sub { display: flex; justify-content: space-between; gap: 32px; align-items: flex-end; margin-top: 36px; flex-wrap: wrap; }
+  .hero-sub { display: flex; flex-direction: column; gap: 14px; align-items: flex-start; margin-top: 36px; }
   .hero-sub p { max-width: 34em; margin: 0; color: var(--ink-soft); font-size: 1.02rem; }
-  .hero-sub .en { font-size: 0.78rem; letter-spacing: 0.1em; font-weight: 700; text-transform: uppercase; color: var(--ink); }
+  .hero-sub .en { font-size: 0.85rem; letter-spacing: 0.06em; font-weight: 700; color: var(--ink); }
   .btn {
     display: inline-block; text-decoration: none; font-weight: 700; font-size: 0.9rem;
     letter-spacing: 0.06em; padding: 14px 28px;
@@ -159,6 +159,8 @@
     display: flex; align-items: center; justify-content: center;
     font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; color: var(--ink-soft); text-transform: uppercase;
   }
+  .case .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .case .ph.has-img { background: none; padding: 0; }
   .case .bd { padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
   .case h3 { margin: 0; font-size: 1.1rem; font-weight: 900; line-height: 1.4; }
   .case .org { font-size: 0.83rem; color: var(--ink-soft); font-weight: 500; }
@@ -366,8 +368,8 @@
   <div class="wrap hero-inner">
     <h1 class="disp hero-h1">지역을 발견하고,<br><span class="accent">참여</span>를 설계합니다</h1>
     <div class="hero-sub">
-      <p>커뮤니티아트랩 발견은 지역의 자원과 사람을 발견하고, 시민이 참여자에서 주체로 성장하도록 참여구조를 설계합니다.</p>
-      <span class="en">Community Artlab Balgyeon</span>
+      <p>커뮤니티아트랩 발견은<br>지역의 자원과 사람을 발견하고,<br>시민이 참여자에서 주체로 성장하도록 참여구조를 설계합니다.</p>
+      <span class="en">Communityartlab Balgyeon</span>
     </div>
     <div class="proof">
       <a href="#work-ecoteam"><b>에코탐사대 생태 크리에이터 과정</b><span>장애인 문화예술교육 · 2027년 진행 예정</span></a>
@@ -496,8 +498,8 @@
           <span class="more-cue">자세히 보기 →</span>
         </div>
       </div>
-      <div class="case" id="work-nature-curator" data-cat="train">
-        <div class="ph">Photo</div>
+      <div class="case" id="work-nature-curator" data-cat="train" data-photos="img/works/nature-curator-1.jpg,img/works/nature-curator-2.jpg">
+        <div class="ph has-img"><img src="img/works/nature-curator-1.jpg" alt="자연놀이 큐레이터 양성과정 참여자 단체 사진" loading="lazy" style="object-position:center 35%"></div>
         <div class="bd">
           <span class="eyebrow">참여설계 · 실행 · 환류</span>
           <h3>자연놀이 큐레이터 양성과정</h3>
@@ -532,8 +534,8 @@
           <span class="more-cue">자세히 보기 →</span>
         </div>
       </div>
-      <div class="case" id="work-hanji" data-cat="exhibit">
-        <div class="ph">Photo</div>
+      <div class="case" id="work-hanji" data-cat="exhibit" data-photos="img/works/hanji-1.jpg,img/works/hanji-2.jpg,img/works/hanji-3.jpg,img/works/hanji-4.jpg">
+        <div class="ph has-img"><img src="img/works/hanji-1.jpg" alt="[한:지] 전시의 지승공예 꽃신" loading="lazy" style="object-position:center"></div>
         <div class="bd">
           <span class="eyebrow">전시기획</span>
           <h3>[한:지] 홍연화 &amp; 경록지승보존연구회</h3>
