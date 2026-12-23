@@ -358,7 +358,7 @@
       <a href="#problems">해결하는 문제</a>
       <a href="#method">방법</a>
       <a href="#works">프로젝트</a>
-      <a href="#insights">연구·인사이트</a>
+      <a href="#insights">연구</a>
       <a href="#contact">의뢰하기</a>
     </nav>
   </div>
@@ -569,32 +569,15 @@
   <span id="news" aria-hidden="true"></span>
   <div class="wrap sec-inner">
     <div class="sec-head">
-      <h2 class="sec-title disp">연구·인사이트</h2>
-      <span class="eyebrow">Research &amp; Insights</span>
-      <p class="sec-sub">시민이 참여자에서 주체로 성장하는 조건을 연구합니다. 현장의 사례가 연구가 되고, 연구가 다시 방법이 됩니다.</p>
+      <h2 class="sec-title disp">연구</h2>
+      <span class="eyebrow">Research</span>
+      <p class="sec-sub">현장에서 생긴 질문을 연구로 이어가고 있습니다.</p>
     </div>
     <div class="paper" id="insight-paper">
       <span class="eyebrow">Paper · 2026.08.23</span>
       <h3>시민 참여형 디지털 아카이브의 참여 양상과 권한 배분</h3>
       <p>익산시민역사기록관 ‘함께 만드는 지도’ 사례를 중심으로</p>
       <span class="award">차세대컨버전스정보서비스학회 2026 하계학술대회 학술우수 논문상</span>
-    </div>
-    <div class="news-list" style="margin-top:28px;">
-      <div class="news-item">
-        <span class="date">준비 중</span>
-        <span class="title">시민이 참가자에서 주체가 되는 조건</span>
-        <span class="cat">글</span>
-      </div>
-      <div class="news-item">
-        <span class="date">준비 중</span>
-        <span class="title">행정은 어디까지 지원하고 어디서 물러나야 하는가</span>
-        <span class="cat">글</span>
-      </div>
-      <div class="news-item">
-        <span class="date">준비 중</span>
-        <span class="title">중간기획자는 무엇을 해야 하는가</span>
-        <span class="cat">글</span>
-      </div>
     </div>
   </div>
 </section>
@@ -636,12 +619,14 @@
           <input type="text" name="연락처" placeholder="이메일 또는 전화번호" required>
         </label>
         <label>의뢰 유형
-          <select name="의뢰 유형">
-            <option>참여구조 진단·기획 자문</option>
-            <option>참여 프로그램 설계·운영</option>
-            <option>시민 주체 양성과정</option>
-            <option>기록·아카이브 (마을지, 구술, 시민 아카이브)</option>
-            <option>기타 (특강·워크숍, 교구 단체 구매)</option>
+          <select name="의뢰 유형" required>
+            <option value="" disabled selected>선택해 주세요</option>
+            <option>시민참여 사업 기획·자문</option>
+            <option>참여 프로그램 기획·운영</option>
+            <option>시민 양성과정 (해설사, 큐레이터, 활동가)</option>
+            <option>전시·기록·발행물 기획</option>
+            <option>특강·워크숍</option>
+            <option>교구 단체 구매·기타</option>
           </select>
         </label>
         <label>어떤 사업을 검토 중이신가요?
