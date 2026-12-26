@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>시민 프로그램 | 커뮤니티아트랩 발견</title>
+<meta name="description" content="커뮤니티아트랩 발견의 시민 프로그램. 일상생태드로잉, 취미탐조 왕송호수 신청 안내.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="시민 프로그램 | 커뮤니티아트랩 발견">
+<meta property="og:image" content="https://artlabbalgyeon.kr/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* 색과 글꼴은 artlabbalgyeon.kr 첫 화면과 같은 값 */
+:root{--bg:#FFFFFF;--ink:#0A0A0A;--ink-soft:#555555;--line:#0A0A0A;--line-soft:#DADADA;--accent:#002FA7;--accent-ink:#FFFFFF}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;word-break:keep-all}
+a{color:inherit;text-decoration:none}
+.disp{font-family:"Black Han Sans","Noto Sans KR",sans-serif;font-weight:400}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+
+.topbar{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:2px solid var(--line)}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:64px}
+.wordmark{display:flex;align-items:center;gap:9px;font-size:20px;line-height:1.1}
+.wordmark small{font-family:"Noto Sans KR",sans-serif;font-weight:700;font-size:.85rem;margin-right:7px}
+.gnb{display:flex;flex-wrap:wrap;gap:6px 24px;font-weight:700;font-size:.9rem}
+.gnb a[aria-current]{color:var(--accent)}
+.gnb a:hover,.gnb a:focus-visible{color:var(--accent)}
+
+.hero{padding:72px 0 56px;border-bottom:2px solid var(--line)}
+.eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.08em;color:var(--ink-soft)}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.1;margin:14px 0 22px;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{max-width:40em;margin:0;color:var(--ink)}
+
+.index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-bottom:2px solid var(--line)}
+.index a{display:block;padding:26px 28px 28px;border-right:1px solid var(--line-soft)}
+.index a:last-child{border-right:0}
+.index a:hover,.index a:focus-visible{background:#F4F6FC}
+.index .no{font-size:.8rem;font-weight:700;color:var(--accent)}
+.index h2{font-size:1.7rem;line-height:1.2;margin:6px 0 8px}
+.index p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.index .meta{margin-top:14px;font-weight:700;font-size:.9rem;color:var(--ink)}
+
+.program{padding:72px 0;border-bottom:2px solid var(--line)}
+.program-head{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(280px,1fr);gap:48px;align-items:start}
+.program h2{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.12;margin:10px 0 20px;text-wrap:balance}
+.lead{font-size:1.05rem;margin:0 0 14px}
+.program p{margin:0 0 12px}
+.sub{font-size:1.25rem;margin:40px 0 14px;padding-top:14px;border-top:1px solid var(--line)}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:6px;padding:12px 0;border-bottom:1px solid var(--line-soft)}
+.steps li::before{content:counter(s,decimal-leading-zero);font-family:"Black Han Sans",sans-serif;font-size:1.15rem;color:var(--accent)}
+.facts{margin:0;display:grid;grid-template-columns:7em 1fr;gap:0}
+.facts dt,.facts dd{margin:0;padding:10px 0;border-bottom:1px solid var(--line-soft)}
+.facts dt{font-weight:700;font-size:.9rem;color:var(--ink-soft)}
+.history{margin:0;padding:0;list-style:none;font-size:.92rem}
+.history li{break-inside:avoid;padding:4px 0}
+.history b{display:inline-block;min-width:5.2em}
+.note{font-size:.88rem;color:var(--ink-soft)}
+
+.apply{position:sticky;top:88px;border:2px solid var(--line);padding:24px}
+.apply .price{font-family:"Black Han Sans",sans-serif;font-size:2.2rem;line-height:1.1}
+.apply .price span{font-family:"Noto Sans KR",sans-serif;font-size:.95rem;font-weight:700;margin-left:4px}
+.apply .term{margin:6px 0 16px;color:var(--ink-soft);font-size:.9rem}
+.apply .round{margin:0 0 16px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-weight:700}
+.btn{display:block;width:100%;padding:14px 18px;border:2px solid var(--accent);background:var(--accent);color:var(--accent-ink);font:inherit;font-weight:700;font-size:.95rem;text-align:center;cursor:pointer}
+.btn:hover,.btn:focus-visible{background:#00227A;border-color:#00227A}
+.btn[aria-disabled="true"]{background:var(--bg);color:var(--ink-soft);border-color:var(--line-soft);cursor:default;pointer-events:none}
+.btn.ghost{margin-top:8px;background:var(--bg);color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover,.btn.ghost:focus-visible{background:var(--ink);color:var(--bg)}
+.apply .small{margin:14px 0 0;font-size:.82rem;color:var(--ink-soft)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+.host{padding:64px 0;border-bottom:2px solid var(--line)}
+.host-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:48px}
+.host h2{font-size:2rem;line-height:1.15;margin:8px 0 0}
+.host ul{margin:0;padding-left:1.1em}
+.host li{padding:3px 0}
+
+.foot{background:var(--ink);color:#fff;padding:44px 0 56px;font-size:.88rem}
+.foot .name{font-size:1.4rem;margin:0 0 12px}
+.foot p{margin:0 0 4px;color:#BBBBBB}
+.foot a{color:#fff;text-decoration:underline}
+
+@media (max-width:820px){
+  .index{grid-template-columns:1fr}
+  .index a{border-right:0;border-bottom:1px solid var(--line-soft)}
+  .program-head,.host-grid{grid-template-columns:1fr;gap:32px}
+  .apply{position:static}
+  .topbar-inner{flex-wrap:wrap;gap:4px 20px;padding-top:10px;padding-bottom:10px}
+  .gnb{width:100%;flex-wrap:nowrap;overflow-x:auto;gap:20px;white-space:nowrap;padding-bottom:2px}
+  .hero{padding:48px 0 40px}
+  .program{padding:52px 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="wordmark disp" href="/">
+      <svg width="24" height="24" viewBox="0 0 100 100" aria-hidden="true">
+        <g fill="currentColor"><circle cx="50" cy="14" r="9"/><circle cx="75.5" cy="24.5" r="9"/><circle cx="86" cy="50" r="9"/><circle cx="75.5" cy="75.5" r="9"/><circle cx="50" cy="86" r="9"/><circle cx="24.5" cy="75.5" r="9"/><circle cx="14" cy="50" r="9"/></g>
+        <circle cx="24.5" cy="24.5" r="9" fill="none" stroke="currentColor" stroke-width="4.5"/>
+      </svg>
+      <span><small>커뮤니티아트랩</small>발견</span>
+    </a>
+    <nav class="gnb" aria-label="주 메뉴">
+      <a href="/#about">발견은</a>
+      <a href="/#problems">하는 일</a>
+      <a href="/#works">프로젝트</a>
+      <a href="#top" aria-current="page">시민 프로그램</a>
+      <a href="/#contact">의뢰하기</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">PROGRAMS · 시민 프로그램</div>
+      <h1 class="disp">매달 신청해서 <em>참여</em>하는 프로그램</h1>
+      <p>커뮤니티아트랩 발견이 시민을 대상으로 직접 운영하는 프로그램입니다. 한 달 단위로 모집하고, 이 페이지에서 신청과 결제를 합니다.</p>
+    </div>
+  </section>
+
+  <nav class="index wrap" aria-label="프로그램 목록" style="padding:0">
+    <a href="#drawing">
+      <div class="no">01</div>
+      <h2 class="disp">일상생태드로잉</h2>
+      <p>매일 생태 사진을 보고 15분 동안 그려서 카톡방에 공유합니다.</p>
+      <div class="meta">한 달 과정 · 30,000원</div>
+    </a>
+    <a href="#birding">
+      <div class="no">02</div>
+      <h2 class="disp">취미탐조 왕송호수</h2>
+      <p>그달에 볼 수 있는 새를 영상으로 먼저 보고, 왕송호수에서 탐조합니다.</p>
+      <div class="meta">월 1회 현장 탐조 · 30,000원</div>
+    </a>
+  </nav>
+
+  <!-- ===== 01 일상생태드로잉 ===== -->
+  <section class="program" id="drawing">
+    <div class="wrap program-head">
+      <div>
+        <div class="eyebrow">01 · 아카이브 아트 교육프로그램</div>
+        <h2 class="disp">일상생태드로잉</h2>
+        <p class="lead">야생에서 만난 동식물을 관찰해서 그리는 관찰 드로잉입니다.</p>
+        <p>매일 아침 생태 사진 3장을 카톡방에 올립니다. 사진을 보고 그려도 되고, 직접 만난 자연물을 보고 그려도 됩니다. 자세히 관찰하면서 선을 따라 그리고 색을 칠합니다. 하루 15~30분이면 됩니다.</p>
+
+        <h3 class="sub disp">진행 방식</h3>
+        <ol class="steps">
+          <li><span>신청하면 카카오톡 단체방에 초대합니다.</span></li>
+          <li><span>매일 아침 6시에 생태 사진 3장이 올라옵니다.</span></li>
+          <li><span>그날 그린 그림을 밤 12시 전에 단체방에 올립니다.</span></li>
+          <li><span>한 달에 한 번 오프라인 모임을 합니다. 날짜와 장소는 참여자와 협의합니다.</span></li>
+        </ol>
+
+        <h3 class="sub disp">운영 기록</h3>
+        <p>2022년 9월에 1기를 시작해 2024년 9월 21기까지 진행했습니다.</p>
+        <ul class="history">
+          <li><b>2022년</b> 1기(9월), 2기(11월), 3기(12월)</li>
+          <li><b>2023년</b> 4기(1월)부터 14기(12월)까지</li>
+          <li><b>2024년</b> 15기(1월)부터 20기(6월), 21기(9월)</li>
+        </ul>
+      </div>
+
+      <aside class="apply" aria-label="일상생태드로잉 신청">
+        <div class="price disp">30,000<span>원</span></div>
+        <p class="term">한 달 과정 · 비대면(카카오톡) + 오프라인 모임 1회</p>
+        <p class="round" data-round="drawing"></p>
+        <a class="btn" data-pay="drawing" href="#">신청하고 결제하기</a>
+        <a class="btn ghost" href="mailto:artlab.balgyeon@gmail.com?subject=일상생태드로잉 문의">문의하기</a>
+        <p class="small">결제는 커뮤니티아트랩 발견 쇼핑몰에서 진행됩니다. 환불 규정은 결제 페이지에 표시된 내용을 따릅니다.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ===== 02 취미탐조 왕송호수 ===== -->
+  <section class="program" id="birding">
+    <div class="wrap program-head">
+      <div>
+        <div class="eyebrow">02 · 생태 프로그램</div>
+        <h2 class="disp">취미탐조 왕송호수</h2>
+        <p class="lead">의왕의 철새도래지 왕송호수에서 하는 탐조 프로그램입니다.</p>
+        <p>현장에 나가기 전에 그달에 만날 수 있는 새를 동영상으로 먼저 봅니다. 활동지는 PDF로 보내 드리고, 탐조하는 날에는 소책자로 인쇄한 활동지를 드립니다.</p>
+
+        <h3 class="sub disp">구성</h3>
+        <dl class="facts">
+          <dt>사전 영상</dt><dd>그달에 볼 수 있는 새 소개</dd>
+          <dt>활동지</dt><dd>PDF 파일, 현장에서는 인쇄한 소책자</dd>
+          <dt>현장 탐조</dt><dd>월 1회, 2시간, 왕송호수</dd>
+          <dt>진행</dt><dd>김은지 (『우리동네 취미탐조 왕송호수』 저자)</dd>
+        </dl>
+        <p class="note" style="margin-top:14px">활동지를 미리 인쇄하기 때문에 신청 인원에 맞춰 준비합니다. 취소와 환불 기준은 결제 페이지에서 확인해 주세요.</p>
+      </div>
+
+      <aside class="apply" aria-label="취미탐조 왕송호수 신청">
+        <div class="price disp">30,000<span>원</span></div>
+        <p class="term">사전 영상 + 활동지 + 현장 탐조 1회</p>
+        <p class="round" data-round="birding"></p>
+        <a class="btn" data-pay="birding" href="#">신청하고 결제하기</a>
+        <a class="btn ghost" href="mailto:artlab.balgyeon@gmail.com?subject=취미탐조 왕송호수 문의">문의하기</a>
+        <p class="small">결제는 커뮤니티아트랩 발견 쇼핑몰에서 진행됩니다. 환불 규정은 결제 페이지에 표시된 내용을 따릅니다.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="host">
+    <div class="wrap host-grid">
+      <div>
+        <div class="eyebrow">진행</div>
+        <h2 class="disp">김은지</h2>
+        <p style="margin:10px 0 0">커뮤니티아트랩 발견 대표<br>아카이브 아트 작가</p>
+      </div>
+      <ul>
+        <li>『우리동네 취미탐조 왕송호수』 저자</li>
+        <li>2018년 새야 놀자 강사, 2021년 랜선 탐조, 2022~2023년 왕송호수·안양천 탐조 운영</li>
+        <li>2022년 한국문화예술교육진흥원 문화예술교육 원데이클래스 작가</li>
+        <li>2022년 한국문화예술교육진흥원 왕송못 순환랩 둠벙이야기 작가</li>
+        <li>2023년 한국문화예술교육진흥원 꿈다락 문화예술학교 왕송못 순환랩 3 지지배배 운영</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="name disp">커뮤니티아트랩 발견</p>
+    <p>문의 <a href="mailto:artlab.balgyeon@gmail.com">artlab.balgyeon@gmail.com</a> · 김은지 010-5122-7236</p>
+    <p data-seller></p>
+  </div>
+</footer>
+
+<script>
+/* ================= 여기만 고치면 됩니다 =================
+   payUrl : 카페24 쇼핑몰의 상품 주소. 비워 두면 버튼이 「결제 준비 중」으로 보이고 눌리지 않습니다.
+   round  : 지금 모집하는 기수 안내 문구. 비워 두면 「다음 기수 일정은 문의해 주세요」로 보입니다.
+   seller : 통신판매업 신고 내용과 같은 판매자 정보. 결제를 열기 전에 채워 주세요. */
+var PROGRAMS = {
+  drawing: { payUrl: "https://artlab26.cafe24.com/surl/O/11", round: "22기 · 2027년 1월 모집 중" },   // 예: round: "22기 · 2027년 3월 1일~31일 · 2월 26일까지 모집"
+  birding: { payUrl: "", round: "" }    // 예: round: "2027년 3월 14일(토) 10~12시 · 3월 10일까지 모집"
+};
+var SELLER = "";  // 예: "상호 커뮤니티아트랩 발견 · 대표 김은지 · 사업자등록번호 000-00-00000 · 통신판매업 신고번호 제0000-00000-0000호 · 주소 ..."
+/* ====================================================== */
+
+Object.keys(PROGRAMS).forEach(function (k) {
+  var p = PROGRAMS[k];
+  var btn = document.querySelector('[data-pay="' + k + '"]');
+  var round = document.querySelector('[data-round="' + k + '"]');
+  if (round) round.textContent = p.round || "다음 기수 일정은 문의해 주세요";
+  if (!btn) return;
+  if (p.payUrl) { btn.href = p.payUrl; }
+  else { btn.textContent = "결제 준비 중"; btn.setAttribute("aria-disabled", "true"); btn.removeAttribute("href"); }
+});
+var s = document.querySelector("[data-seller]");
+if (s) { if (SELLER) s.textContent = SELLER; else s.remove(); }
+</script>
+</body>
+</html>
