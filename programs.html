@@ -89,17 +89,26 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offse
 .part-head .no{font-family:"Black Han Sans",sans-serif;font-size:1.2rem;color:#8FA8FF}
 .part-head h2{margin:0;font-size:clamp(1.6rem,3.6vw,2.4rem);line-height:1.15}
 .kits-sec{padding:56px 0 72px;border-bottom:2px solid var(--line)}
-.kits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.kit{border:2px solid var(--line);padding:24px;display:flex;flex-direction:column;gap:10px}
-.kit h3{margin:0;font-size:1.45rem;line-height:1.3}
-.kit p{margin:0;color:var(--ink-soft);font-size:.92rem;flex:1}
-.kit .btn.ghost{margin-top:0}
-.kit-btns{display:flex;flex-direction:column;gap:8px;min-height:124px}
+.kits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.kit{border:2px solid var(--line);display:flex;flex-direction:column}
+.kit-ph{aspect-ratio:4/3;border-bottom:2px solid var(--line);overflow:hidden;background:#F2F2F2}
+.kit-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.kit-ph.empty{background:var(--ink);color:#fff;display:flex;align-items:flex-end;padding:18px}
+.kit-ph.empty span{font-size:2.4rem;line-height:1;color:#8FA8FF}
+.kit-bd{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.kit h3{margin:0;font-size:1.3rem;line-height:1.3}
+.kit p{margin:0;color:var(--ink-soft);font-size:.9rem;flex:1}
+.kit-price{font-family:"Black Han Sans",sans-serif;font-size:1.5rem;line-height:1.2;margin-top:4px}
+.kit-price span{font-family:"Noto Sans KR",sans-serif;font-size:.85rem;font-weight:700;margin-left:3px}
+.kit-price small{font-family:"Noto Sans KR",sans-serif;font-size:.85rem;font-weight:700;color:var(--ink-soft)}
+.shop-more{margin-top:28px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.shop-more .btn.more{width:auto;display:inline-block;padding:14px 28px}
+.shop-more p{margin:0;font-size:.92rem}
+.shop-more p a{text-decoration:underline;font-weight:700}
 .tagline{font-family:"Noto Sans KR",sans-serif;font-weight:500;font-size:.72rem;letter-spacing:.04em;color:var(--ink-soft);margin-left:4px;padding-left:12px;border-left:1px solid var(--line-soft,#DADADA);white-space:nowrap;align-self:center}
 @media (max-width:640px){.wordmark{flex-wrap:wrap;row-gap:2px}.tagline{flex-basis:100%;margin-left:0;padding-left:0;border-left:0}}
 @media (max-width:820px){
-  .kits{grid-template-columns:1fr}
-  .kit-btns{min-height:0}
+  .kits{grid-template-columns:repeat(2,minmax(0,1fr))}
   .index{grid-template-columns:1fr}
   .index a{border-right:0;border-bottom:1px solid var(--line-soft)}
   .program-head,.host-grid{grid-template-columns:1fr;gap:32px}
@@ -109,6 +118,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offse
   .hero{padding:48px 0 40px}
   .program{padding:52px 0}
 }
+@media (max-width:520px){.kits{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -141,7 +151,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offse
     <div class="wrap">
       <div class="eyebrow">CLASSES &amp; KITS · 수업·교구 신청</div>
       <h1 class="disp"><em>문화예술</em> 수업 신청·교구 구입</h1>
-      <p>커뮤니티아트랩 발견이 직접 운영하는 문화예술 클래스와, 동네를 탐구하는 교구·발행물을 모았습니다. 클래스는 한 달 단위로 모집하고 이 페이지에서 신청과 결제를 합니다. 교구와 책은 스마트스토어에서 구입할 수 있습니다.</p>
+      <p>커뮤니티아트랩 발견이 직접 운영하는 문화예술 클래스와, 동네를 탐구하는 교구·발행물을 모았습니다. 클래스는 한 달 단위로 모집하고 이 페이지에서 신청과 결제를 합니다. 교구와 책은 쇼핑몰이나 네이버 스마트스토어에서 구입할 수 있습니다.</p>
     </div>
   </section>
 
@@ -155,8 +165,8 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offse
     <a href="#kits">
       <div class="no">02</div>
       <h2 class="disp">교구·발행물</h2>
-      <p>마을지도 키트, 『우리동네 취미탐조 왕송호수』, 경기도 역사탐험 키트</p>
-      <div class="meta">스마트스토어 구입 · 단체 구매 견적</div>
+      <p>경기도 역사탐험 키트, 마을지도 키트, 취미탐조 안내서, 탐조수첩 스티커</p>
+      <div class="meta">온라인 구입 · 단체 구매 견적</div>
     </a>
   </nav>
 
@@ -252,32 +262,51 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offse
       <p class="lead">지역을 읽는 도구와 기록의 결과물입니다. 단체·기관 구매는 세금계산서 발행과 수량 견적이 가능합니다.</p>
       <div class="kits">
         <div class="kit">
-          <div class="eyebrow">Activity Kit · Kit 02</div>
-          <h3 class="disp">내 손으로 그리는 마을지도 키트</h3>
-          <p>우리 동네를 직접 걷고, 보고, 기록하는 지역 탐구 활동 키트입니다.</p>
-          <div class="kit-btns">
+          <div class="kit-ph"><img src="img/shop/history-kit.jpg" alt="경기도 역사탐험 키트 구성품: 문화유산 카드와 인물 카드 케이스, 벨, 말과 주사위" loading="lazy"></div>
+          <div class="kit-bd">
+            <div class="eyebrow">교구</div>
+            <h3 class="disp">경기도 역사탐험 키트</h3>
+            <p>경기도 31개 시·군의 문화유산과 인물을 보드게임, 카드, 활동지로 배우는 초등 사회 교구입니다.</p>
+            <div class="kit-price">60,000<span>원</span></div>
+            <a class="btn" href="https://artlab26.cafe24.com/product/detail.html?product_no=12" target="_blank" rel="noopener">구입하기</a>
+          </div>
+        </div>
+        <div class="kit">
+          <div class="kit-ph empty" aria-hidden="true"><span class="disp">교구</span></div>
+          <div class="kit-bd">
+            <div class="eyebrow">교구</div>
+            <h3 class="disp">내 손으로 그리는 마을지도 키트</h3>
+            <p>우리 동네를 직접 걷고, 보고, 기록하는 지역 탐구 활동 키트입니다.</p>
+            <div class="kit-price"><small>가격은 스토어에서 확인</small></div>
             <a class="btn" href="https://smartstore.naver.com/eddanggomaeul/products/13312850030" target="_blank" rel="noopener">스마트스토어에서 구입</a>
           </div>
         </div>
         <div class="kit">
-          <div class="eyebrow">Book · 발행물</div>
-          <h3 class="disp">우리동네 취미탐조 왕송호수</h3>
-          <p>왕송호수의 새들을 관찰하며 동네를 다시 발견하는 취미탐조 안내서.</p>
-          <div class="kit-btns">
+          <div class="kit-ph empty" aria-hidden="true"><span class="disp">책·활동지</span></div>
+          <div class="kit-bd">
+            <div class="eyebrow">책·활동지</div>
+            <h3 class="disp">우리동네 취미탐조 왕송호수</h3>
+            <p>왕송호수의 새들을 관찰하며 동네를 다시 발견하는 취미탐조 안내서입니다.</p>
+            <div class="kit-price"><small>가격은 스토어에서 확인</small></div>
             <a class="btn" href="https://smartstore.naver.com/eddanggomaeul/products/5246498329" target="_blank" rel="noopener">스마트스토어에서 구입</a>
-            <a class="btn ghost" href="https://smartstore.naver.com/eddanggomaeul/products/5072936785" target="_blank" rel="noopener">탐조수첩 스티커</a>
           </div>
         </div>
         <div class="kit">
-          <div class="eyebrow">Board Game · Kit 01</div>
-          <h3 class="disp">경기도 역사탐험 키트</h3>
-          <p>경기도의 역사와 문화유산을 카드와 보드 위에서 탐험하는 학급용 교구.</p>
-          <div class="kit-btns">
-            <a class="btn" href="https://smartstore.naver.com/eddanggomaeul/products/13312945392" target="_blank" rel="noopener">스마트스토어에서 구입</a>
+          <div class="kit-ph empty" aria-hidden="true"><span class="disp">굿즈</span></div>
+          <div class="kit-bd">
+            <div class="eyebrow">굿즈</div>
+            <h3 class="disp">탐조수첩 스티커</h3>
+            <p>탐조수첩과 함께 쓰는 스티커입니다.</p>
+            <div class="kit-price"><small>가격은 스토어에서 확인</small></div>
+            <a class="btn" href="https://smartstore.naver.com/eddanggomaeul/products/5072936785" target="_blank" rel="noopener">스마트스토어에서 구입</a>
           </div>
         </div>
       </div>
-      <p class="note" style="margin-top:22px">단체 구매 문의는 <a href="/#contact" style="text-decoration:underline">의뢰하기</a>에서 "교구 단체 구매·기타"를 골라 보내 주세요.</p>
+      <div class="shop-more">
+        <a class="btn more" href="https://artlab26.cafe24.com/product/list.html?cate_no=43" target="_blank" rel="noopener">전체 상품 보기 →</a>
+        <p>모든 상품은 <a href="https://smartstore.naver.com/eddanggomaeul" target="_blank" rel="noopener">네이버 스마트스토어</a>에서도 구입할 수 있습니다.</p>
+      </div>
+      <p class="note" style="margin-top:18px">단체 구매 문의는 <a href="/#contact" style="text-decoration:underline">의뢰하기</a>에서 "교구 단체 구매·기타"를 골라 보내 주세요.</p>
     </div>
   </section>
 </main>
